@@ -18,7 +18,7 @@ Once compiled, you can run your program as:
 ./bstdict
 ```
 
-Output includes a number of tests to ensure the program works correctly followed by a number of extremely useful dictionary statistics.
+A number of tests are included to ensure the program works correctly.
 
 ## Testing
 
