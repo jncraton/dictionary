@@ -1,13 +1,13 @@
-all: bst_dict
+all: bstdict
 
-bst_dict: bst_dict.cc
-	g++ -std=c++23 -Wall -O2 bst_dict.cc -o bst_dict
+bstdict: bstdict.cc
+	g++ -std=c++23 -Wall -O2 bstdict.cc -o bstdict
 
 format:
-	clang-format -i bst_dict.cc
+	clang-format -i bstdict.cc
 
-test: bst_dict
-	./bst_dict
+test: bstdict
+	./bstdict
 
 clean:
-	rm -f bst_dict
+	rm -f bstdict

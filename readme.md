@@ -15,7 +15,7 @@ After completing this experience, learners will be able to:
 Once compiled, you can run your program as:
 
 ```
-./bst_dict
+./bstdict
 ```
 
 Output includes a number of tests to ensure the program works correctly followed by a number of extremely useful dictionary statistics.
